@@ -1,0 +1,67 @@
+services:
+  opencloud:
+    image: opencloud-flow:local
+    build:
+      context: ../opencloud
+      dockerfile_inline: |
+        FROM quay.io/opencloudeu/nodejs-ci:24 AS generate
+        COPY ./ /opencloud/
+        WORKDIR /opencloud/services/idp
+        RUN make node-generate-prod
+
+        FROM quay.io/opencloudeu/golang-ci:1.26 AS build
+        ARG TARGETARCH
+        COPY --from=generate /opencloud /opencloud
+        WORKDIR /opencloud/opencloud
+        RUN make release-linux-docker-$$TARGETARCH DIST=/dist VERSION=flow-test EDITION=dev
+
+        FROM alpine:3.24
+        ARG TARGETARCH
+        RUN apk add --no-cache attr ca-certificates curl mailcap tree && \
+            echo 'hosts: files dns' >| /etc/nsswitch.conf
+        RUN addgroup -g 1000 -S opencloud-group && \
+            adduser -S --ingroup opencloud-group --uid 1000 opencloud-user --home /var/lib/opencloud
+        RUN mkdir -p /var/lib/opencloud/web/assets/apps /etc/opencloud && \
+            chown -R opencloud-user:opencloud-group /var/lib/opencloud /etc/opencloud && \
+            chmod -R 751 /var/lib/opencloud /etc/opencloud
+        VOLUME ["/var/lib/opencloud", "/etc/opencloud"]
+        WORKDIR /var/lib/opencloud
+        USER 1000
+        EXPOSE 9200/tcp
+        ENTRYPOINT ["/usr/bin/opencloud"]
+        CMD ["server"]
+        COPY --from=build /dist/binaries/opencloud-linux-$$TARGETARCH /usr/bin/opencloud
+    environment:
+      OC_URL: https://${OC_DOMAIN}
+      OC_CONFIG_DIR: /etc/opencloud
+      IDM_ADMIN_PASSWORD: ${INITIAL_ADMIN_PASSWORD}
+      PROXY_ENABLE_BASIC_AUTH: 'true'
+      GRAPH_DEBUG_ADDR: 0.0.0.0:9230
+      SETTINGS_DEBUG_ADDR: 0.0.0.0:9231
+
+  front-flow:
+    build:
+      context: ../web
+      dockerfile_inline: |
+        FROM node:24-bookworm
+        WORKDIR /workspace/web
+        RUN corepack enable
+        COPY . .
+        RUN pnpm install --frozen-lockfile
+    command: ['node', '/flow-tests/run-front-flow.mjs']
+    environment:
+      FLOW_BACKEND_URL: http://opencloud:9200
+      FLOW_BACKEND_HOST: ${OC_DOMAIN}
+      FLOW_ADMIN_PASSWORD: ${INITIAL_ADMIN_PASSWORD}
+      FLOW_GRAPH_HEALTH_URL: http://opencloud:9230/healthz
+      FLOW_SETTINGS_HEALTH_URL: http://opencloud:9231/healthz
+    volumes:
+      - ./tests/run-front-flow.mjs:/flow-tests/run-front-flow.mjs:ro
+    depends_on:
+      opencloud:
+        condition: service_started
+    networks:
+      - opencloud-net
+
+networks:
+  opencloud-net:
