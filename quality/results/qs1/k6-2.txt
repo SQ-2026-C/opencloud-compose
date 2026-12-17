@@ -1,0 +1,380 @@
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"SMTP_PORT\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"SMTP_AUTHENTICATION\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"SMTP_USERNAME\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"START_ADDITIONAL_SERVICES\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"SMTP_HOST\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"SMTP_PASSWORD\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"DEFAULT_LANGUAGE\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"SMTP_USERNAME\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"DEFAULT_LANGUAGE\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"SMTP_PORT\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"SMTP_AUTHENTICATION\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"SMTP_PASSWORD\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"SMTP_HOST\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"SMTP_AUTHENTICATION\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"DEFAULT_LANGUAGE\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"SMTP_HOST\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"SMTP_USERNAME\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"SMTP_PASSWORD\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"SMTP_PORT\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"SMTP_HOST\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"SMTP_USERNAME\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"SMTP_PASSWORD\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"DEFAULT_LANGUAGE\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"SMTP_AUTHENTICATION\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"SMTP_PORT\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"DEFAULT_LANGUAGE\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"SMTP_USERNAME\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"SMTP_PASSWORD\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"SMTP_HOST\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"SMTP_PORT\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"SMTP_AUTHENTICATION\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"SMTP_PASSWORD\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"SMTP_AUTHENTICATION\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"SMTP_USERNAME\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"SMTP_PORT\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"DEFAULT_LANGUAGE\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"SMTP_HOST\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"SMTP_HOST\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"SMTP_USERNAME\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"DEFAULT_LANGUAGE\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"SMTP_PORT\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"SMTP_AUTHENTICATION\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"SMTP_PASSWORD\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"SMTP_PORT\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"SMTP_PASSWORD\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"SMTP_USERNAME\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"SMTP_HOST\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"SMTP_AUTHENTICATION\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T15:29:54-05:00" level=warning msg="The \"DEFAULT_LANGUAGE\" variable is not set. Defaulting to a blank string."
+ Container opencloud-k6-run-8ff6164b219d Creating 
+ Container opencloud-k6-run-8ff6164b219d Created 
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+     execution: local
+        script: /scripts/load.js
+        output: -
+
+     scenarios: (100.00%) 2 scenarios, 25 max VUs, 1m40s max duration (incl. graceful stop):
+              * warm_up: 5 looping VUs for 10s (gracefulStop: 30s)
+              * load: 20 looping VUs for 1m0s (startTime: 10s, gracefulStop: 30s)
+
+
+running (0m01.0s), 05/25 VUs, 0 complete and 0 interrupted iterations
+warm_up   [  10% ] 5 VUs    01.0s/10s
+load    • [   0% ] waiting  09.0s
+
+running (0m02.0s), 05/25 VUs, 5 complete and 0 interrupted iterations
+warm_up   [  20% ] 5 VUs    02.0s/10s
+load    • [   0% ] waiting  08.0s
+
+running (0m03.0s), 05/25 VUs, 10 complete and 0 interrupted iterations
+warm_up   [  30% ] 5 VUs    03.0s/10s
+load    • [   0% ] waiting  07.0s
+
+running (0m04.0s), 05/25 VUs, 15 complete and 0 interrupted iterations
+warm_up   [  40% ] 5 VUs    04.0s/10s
+load    • [   0% ] waiting  06.0s
+
+running (0m05.0s), 05/25 VUs, 20 complete and 0 interrupted iterations
+warm_up   [  50% ] 5 VUs    05.0s/10s
+load    • [   0% ] waiting  05.0s
+
+running (0m06.0s), 05/25 VUs, 25 complete and 0 interrupted iterations
+warm_up   [  60% ] 5 VUs    06.0s/10s
+load    • [   0% ] waiting  04.0s
+
+running (0m07.0s), 05/25 VUs, 30 complete and 0 interrupted iterations
+warm_up   [  70% ] 5 VUs    07.0s/10s
+load    • [   0% ] waiting  03.0s
+
+running (0m08.0s), 05/25 VUs, 35 complete and 0 interrupted iterations
+warm_up   [  80% ] 5 VUs    08.0s/10s
+load    • [   0% ] waiting  02.0s
+
+running (0m09.0s), 05/25 VUs, 40 complete and 0 interrupted iterations
+warm_up   [  90% ] 5 VUs    09.0s/10s
+load    • [   0% ] waiting  01.0s
+
+running (0m10.0s), 05/25 VUs, 45 complete and 0 interrupted iterations
+warm_up   [ 100% ] 5 VUs    10.0s/10s
+load    • [   0% ] waiting  00.0s
+
+running (0m11.0s), 20/25 VUs, 50 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [   2% ] 20 VUs  0m01.0s/1m0s
+
+running (0m12.0s), 20/25 VUs, 70 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [   3% ] 20 VUs  0m02.0s/1m0s
+
+running (0m13.0s), 20/25 VUs, 90 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [   5% ] 20 VUs  0m03.0s/1m0s
+
+running (0m14.0s), 20/25 VUs, 97 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [   7% ] 20 VUs  0m04.0s/1m0s
+
+running (0m15.0s), 20/25 VUs, 114 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [   8% ] 20 VUs  0m05.0s/1m0s
+
+running (0m16.0s), 20/25 VUs, 134 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  10% ] 20 VUs  0m06.0s/1m0s
+
+running (0m17.0s), 20/25 VUs, 153 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  12% ] 20 VUs  0m07.0s/1m0s
+
+running (0m18.0s), 20/25 VUs, 173 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  13% ] 20 VUs  0m08.0s/1m0s
+
+running (0m19.0s), 20/25 VUs, 193 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  15% ] 20 VUs  0m09.0s/1m0s
+
+running (0m20.0s), 20/25 VUs, 198 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  17% ] 20 VUs  0m10.0s/1m0s
+
+running (0m21.0s), 20/25 VUs, 218 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  18% ] 20 VUs  0m11.0s/1m0s
+
+running (0m22.0s), 20/25 VUs, 238 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  20% ] 20 VUs  0m12.0s/1m0s
+
+running (0m23.0s), 20/25 VUs, 258 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  22% ] 20 VUs  0m13.0s/1m0s
+
+running (0m24.0s), 20/25 VUs, 278 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  23% ] 20 VUs  0m14.0s/1m0s
+
+running (0m25.0s), 20/25 VUs, 298 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  25% ] 20 VUs  0m15.0s/1m0s
+
+running (0m26.0s), 20/25 VUs, 302 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  27% ] 20 VUs  0m16.0s/1m0s
+
+running (0m27.0s), 20/25 VUs, 322 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  28% ] 20 VUs  0m17.0s/1m0s
+
+running (0m28.0s), 20/25 VUs, 342 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  30% ] 20 VUs  0m18.0s/1m0s
+
+running (0m29.0s), 20/25 VUs, 362 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  32% ] 20 VUs  0m19.0s/1m0s
+
+running (0m30.0s), 20/25 VUs, 367 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  33% ] 20 VUs  0m20.0s/1m0s
+
+running (0m31.0s), 20/25 VUs, 385 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  35% ] 20 VUs  0m21.0s/1m0s
+
+running (0m32.0s), 20/25 VUs, 405 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  37% ] 20 VUs  0m22.0s/1m0s
+
+running (0m33.0s), 20/25 VUs, 425 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  38% ] 20 VUs  0m23.0s/1m0s
+
+running (0m34.0s), 20/25 VUs, 445 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  40% ] 20 VUs  0m24.0s/1m0s
+
+running (0m35.0s), 20/25 VUs, 450 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  42% ] 20 VUs  0m25.0s/1m0s
+
+running (0m36.0s), 20/25 VUs, 470 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  43% ] 20 VUs  0m26.0s/1m0s
+
+running (0m37.0s), 20/25 VUs, 490 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  45% ] 20 VUs  0m27.0s/1m0s
+
+running (0m38.0s), 20/25 VUs, 507 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  47% ] 20 VUs  0m28.0s/1m0s
+
+running (0m39.0s), 20/25 VUs, 527 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  48% ] 20 VUs  0m29.0s/1m0s
+
+running (0m40.0s), 20/25 VUs, 534 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  50% ] 20 VUs  0m30.0s/1m0s
+
+running (0m41.0s), 20/25 VUs, 554 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  52% ] 20 VUs  0m31.0s/1m0s
+
+running (0m42.0s), 20/25 VUs, 574 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  53% ] 20 VUs  0m32.0s/1m0s
+
+running (0m43.0s), 20/25 VUs, 592 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  55% ] 20 VUs  0m33.0s/1m0s
+
+running (0m44.0s), 20/25 VUs, 612 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  57% ] 20 VUs  0m34.0s/1m0s
+
+running (0m45.0s), 20/25 VUs, 618 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  58% ] 20 VUs  0m35.0s/1m0s
+
+running (0m46.0s), 20/25 VUs, 637 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  60% ] 20 VUs  0m36.0s/1m0s
+
+running (0m47.0s), 20/25 VUs, 657 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  62% ] 20 VUs  0m37.0s/1m0s
+
+running (0m48.0s), 20/25 VUs, 677 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  63% ] 20 VUs  0m38.0s/1m0s
+
+running (0m49.0s), 20/25 VUs, 697 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  65% ] 20 VUs  0m39.0s/1m0s
+
+running (0m50.0s), 20/25 VUs, 700 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  67% ] 20 VUs  0m40.0s/1m0s
+
+running (0m51.0s), 20/25 VUs, 720 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  68% ] 20 VUs  0m41.0s/1m0s
+
+running (0m52.0s), 20/25 VUs, 740 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  70% ] 20 VUs  0m42.0s/1m0s
+
+running (0m53.0s), 20/25 VUs, 760 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  72% ] 20 VUs  0m43.0s/1m0s
+
+running (0m54.0s), 20/25 VUs, 765 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  73% ] 20 VUs  0m44.0s/1m0s
+
+running (0m55.0s), 20/25 VUs, 783 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  75% ] 20 VUs  0m45.0s/1m0s
+
+running (0m56.0s), 20/25 VUs, 803 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  77% ] 20 VUs  0m46.0s/1m0s
+
+running (0m57.0s), 20/25 VUs, 823 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  78% ] 20 VUs  0m47.0s/1m0s
+
+running (0m58.0s), 20/25 VUs, 843 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  80% ] 20 VUs  0m48.0s/1m0s
+
+running (0m59.0s), 20/25 VUs, 861 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  82% ] 20 VUs  0m49.0s/1m0s
+
+running (1m00.0s), 20/25 VUs, 867 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  83% ] 20 VUs  0m50.0s/1m0s
+
+running (1m01.0s), 20/25 VUs, 887 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  85% ] 20 VUs  0m51.0s/1m0s
+
+running (1m02.0s), 20/25 VUs, 907 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  87% ] 20 VUs  0m52.0s/1m0s
+
+running (1m03.0s), 20/25 VUs, 927 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  88% ] 20 VUs  0m53.0s/1m0s
+
+running (1m04.0s), 20/25 VUs, 930 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  90% ] 20 VUs  0m54.0s/1m0s
+
+running (1m05.0s), 20/25 VUs, 950 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  92% ] 20 VUs  0m55.0s/1m0s
+
+running (1m06.0s), 20/25 VUs, 970 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  93% ] 20 VUs  0m56.0s/1m0s
+
+running (1m07.0s), 20/25 VUs, 990 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  95% ] 20 VUs  0m57.0s/1m0s
+
+running (1m08.0s), 20/25 VUs, 992 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  97% ] 20 VUs  0m58.0s/1m0s
+
+running (1m09.0s), 20/25 VUs, 1012 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [  98% ] 20 VUs  0m59.0s/1m0s
+
+running (1m10.0s), 20/25 VUs, 1032 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load      [ 100% ] 20 VUs  1m00.0s/1m0s
+
+running (1m11.0s), 01/25 VUs, 1051 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load    ↓ [ 100% ] 20 VUs  1m0s
+
+     ✓ list: 207
+     ✓ upload: 201
+
+     checks..........................: 100.00% 1052 out of 1052
+     data_received...................: 49 MB   686 kB/s
+     data_sent.......................: 2.6 MB  37 kB/s
+     http_req_blocked................: avg=148.28µs min=160ns   med=611ns    p(90)=1.15µs   p(95)=1.55µs   p(99)=6.43ms   max=9.29ms  
+     http_req_connecting.............: avg=7.41µs   min=0s      med=0s       p(90)=0s       p(95)=0s       p(99)=199.3µs  max=1.11ms  
+     http_req_duration...............: avg=202.53ms min=33.7ms  med=216.96ms p(90)=317.28ms p(95)=353.45ms p(99)=484.4ms  max=515.8ms 
+       { expected_response:true }....: avg=202.53ms min=33.7ms  med=216.96ms p(90)=317.28ms p(95)=353.45ms p(99)=484.4ms  max=515.8ms 
+     ✓ { scenario:load,op:list }.....: avg=212.89ms min=33.7ms  med=229.28ms p(90)=320.5ms  p(95)=371.12ms p(99)=486.68ms max=515.8ms 
+     ✓ { scenario:load,op:upload }...: avg=190ms    min=34.32ms med=200.69ms p(90)=281.15ms p(95)=334.93ms p(99)=431.18ms max=498.9ms 
+     ✓ { scenario:load }.............: avg=208.1ms  min=33.7ms  med=221.55ms p(90)=319.14ms p(95)=357.96ms p(99)=484.97ms max=515.8ms 
+     http_req_failed.................: 0.00%   0 out of 1052
+     ✓ { scenario:load }.............: 0.00%   0 out of 1002
+     http_req_receiving..............: avg=359.26µs min=13.55µs med=230.05µs p(90)=552.11µs p(95)=1.07ms   p(99)=3.05ms   max=17ms    
+     http_req_sending................: avg=286.63µs min=48.09µs med=161.07µs p(90)=486.4µs  p(95)=910.59µs p(99)=2.56ms   max=7.54ms  
+     http_req_tls_handshaking........: avg=135.37µs min=0s      med=0s       p(90)=0s       p(95)=0s       p(99)=6.19ms   max=9ms     
+     http_req_waiting................: avg=201.89ms min=33.24ms med=216.43ms p(90)=316.39ms p(95)=352.51ms p(99)=482.94ms max=515.47ms
+     http_reqs.......................: 1052    14.806062/s
+     iteration_duration..............: avg=1.2s     min=1.03s   med=1.21s    p(90)=1.31s    p(95)=1.35s    p(99)=1.49s    max=1.52s   
+     iterations......................: 1052    14.806062/s
+     vus.............................: 1       min=1            max=20
+     vus_max.........................: 25      min=25           max=25
+
+
+running (1m11.1s), 00/25 VUs, 1052 complete and 0 interrupted iterations
+warm_up ✓ [ 100% ] 5 VUs   10s
+load    ✓ [ 100% ] 20 VUs  1m0s

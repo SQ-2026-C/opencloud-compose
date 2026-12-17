@@ -1,0 +1,1562 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-12-17T23:21:04.901176387Z",
+  "ArtifactName": "opencloud-local:dev",
+  "ArtifactType": "container_image",
+  "Metadata": {
+    "OS": {
+      "Family": "alpine",
+      "Name": "3.24.4"
+    },
+    "ImageID": "sha256:b5a62e5f1c8052b1058e97ee97c98148532ceb347d8fa1278f6fed0553e26995",
+    "DiffIDs": [
+      "sha256:75f1d9657d880da5f75298e8f40e9928bb6e260c50d26f97af196845307e3064",
+      "sha256:223695c91f76e7920cf2d55b8e4e56d3fa4818b5e292a98ea9c1baae615fc9eb",
+      "sha256:74191d7ac8fcc915712887eb777d63628b472748b7f44250597a9c9e8863209e",
+      "sha256:3059a1ad381b1a65f29caafc1922e79df31e0787c2bdcbcf4b223597dac8be7f",
+      "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
+      "sha256:aff5782a08aba236a218b6d9701b612ab3ec27ac32f59815477749b81a668a30"
+    ],
+    "RepoTags": [
+      "opencloud-local:dev"
+    ],
+    "RepoDigests": [
+      "opencloud-local@sha256:b5a62e5f1c8052b1058e97ee97c98148532ceb347d8fa1278f6fed0553e26995"
+    ],
+    "ImageConfig": {
+      "architecture": "amd64",
+      "created": "2026-12-17T15:25:03.983093194-05:00",
+      "history": [
+        {
+          "created": "2026-11-05T18:00:28Z",
+          "created_by": "ADD alpine-minirootfs-3.24.4-x86_64.tar.gz / # buildkit",
+          "comment": "buildkit.dockerfile.v0"
+        },
+        {
+          "created": "2026-11-05T18:00:28Z",
+          "created_by": "CMD [\"/bin/sh\"]",
+          "comment": "buildkit.dockerfile.v0",
+          "empty_layer": true
+        },
+        {
+          "created": "2026-11-23T23:17:42Z",
+          "created_by": "RUN /bin/sh -c apk add --no-cache attr bash ca-certificates curl imagemagick                        inotify-tools libc6-compat mailcap tree patch \u0026\u0026     echo 'hosts: files dns' \u003e| /etc/nsswitch.conf # buildkit",
+          "comment": "buildkit.dockerfile.v0"
+        },
+        {
+          "created": "2026-11-23T23:17:42Z",
+          "created_by": "RUN /bin/sh -c addgroup -g 1000 -S opencloud-group \u0026\u0026   adduser -S --ingroup opencloud-group --uid 1000 opencloud-user --home /var/lib/opencloud # buildkit",
+          "comment": "buildkit.dockerfile.v0"
+        },
+        {
+          "created": "2026-11-23T23:17:43Z",
+          "created_by": "RUN /bin/sh -c mkdir -p /var/lib/opencloud/web/assets/apps \u0026\u0026  chown -R opencloud-user:opencloud-group /var/lib/opencloud \u0026\u0026  chmod -R 751 /var/lib/opencloud \u0026\u0026  mkdir -p /etc/opencloud \u0026\u0026  chown -R opencloud-user:opencloud-group /etc/opencloud \u0026\u0026  chmod -R 751 /etc/opencloud # buildkit",
+          "comment": "buildkit.dockerfile.v0"
+        },
+        {
+          "created": "2026-11-23T23:17:43Z",
+          "created_by": "VOLUME [/var/lib/opencloud /etc/opencloud]",
+          "comment": "buildkit.dockerfile.v0",
+          "empty_layer": true
+        },
+        {
+          "created": "2026-11-23T23:17:43Z",
+          "created_by": "WORKDIR /var/lib/opencloud",
+          "comment": "buildkit.dockerfile.v0"
+        },
+        {
+          "created": "2026-11-23T23:17:43Z",
+          "created_by": "USER 1000",
+          "comment": "buildkit.dockerfile.v0",
+          "empty_layer": true
+        },
+        {
+          "created": "2026-11-23T23:17:43Z",
+          "created_by": "EXPOSE 9200/tcp",
+          "comment": "buildkit.dockerfile.v0",
+          "empty_layer": true
+        },
+        {
+          "created": "2026-11-23T23:17:43Z",
+          "created_by": "ENTRYPOINT [\"/usr/bin/opencloud\"]",
+          "comment": "buildkit.dockerfile.v0",
+          "empty_layer": true
+        },
+        {
+          "created": "2026-11-23T23:17:43Z",
+          "created_by": "CMD [\"server\"]",
+          "comment": "buildkit.dockerfile.v0",
+          "empty_layer": true
+        },
+        {
+          "created": "2026-12-17T20:25:03Z",
+          "created_by": "COPY /opencloud /usr/bin/opencloud # buildkit",
+          "comment": "buildkit.dockerfile.v0"
+        }
+      ],
+      "os": "linux",
+      "rootfs": {
+        "type": "layers",
+        "diff_ids": [
+          "sha256:75f1d9657d880da5f75298e8f40e9928bb6e260c50d26f97af196845307e3064",
+          "sha256:223695c91f76e7920cf2d55b8e4e56d3fa4818b5e292a98ea9c1baae615fc9eb",
+          "sha256:74191d7ac8fcc915712887eb777d63628b472748b7f44250597a9c9e8863209e",
+          "sha256:3059a1ad381b1a65f29caafc1922e79df31e0787c2bdcbcf4b223597dac8be7f",
+          "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
+          "sha256:aff5782a08aba236a218b6d9701b612ab3ec27ac32f59815477749b81a668a30"
+        ]
+      },
+      "config": {
+        "Cmd": [
+          "server"
+        ],
+        "Entrypoint": [
+          "/usr/bin/opencloud"
+        ],
+        "Env": [
+          "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+        ],
+        "Labels": {
+          "com.docker.compose.project": "opencloud",
+          "com.docker.compose.service": "opencloud",
+          "com.docker.compose.version": "5.8.1"
+        },
+        "User": "1000",
+        "Volumes": {
+          "/etc/opencloud": {},
+          "/var/lib/opencloud": {}
+        },
+        "WorkingDir": "/var/lib/opencloud",
+        "ArgsEscaped": true
+      }
+    }
+  },
+  "Results": [
+    {
+      "Target": "opencloud-local:dev (alpine 3.24.4)",
+      "Class": "os-pkgs",
+      "Type": "alpine",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2026-140044",
+          "PkgID": "busybox@1.37.0-r31",
+          "PkgName": "busybox",
+          "PkgIdentifier": {
+            "PURL": "pkg:apk/alpine/busybox@1.37.0-r31?arch=x86_64\u0026distro=3.24.4",
+            "UID": "e856695ff3d047e0"
+          },
+          "InstalledVersion": "1.37.0-r31",
+          "FixedVersion": "1.37.0-r32",
+          "Status": "fixed",
+          "Layer": {
+            "Digest": "sha256:881fc932939efef04ca120ad44bbd2c0917851eb247aa4995428afb1e80ede17",
+            "DiffID": "sha256:75f1d9657d880da5f75298e8f40e9928bb6e260c50d26f97af196845307e3064"
+          },
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-140044",
+          "DataSource": {
+            "ID": "alpine",
+            "Name": "Alpine Secdb",
+            "URL": "https://secdb.alpinelinux.org/"
+          },
+          "Title": "busybox: BusyBox: Information disclosure via unconfigured HTTP daemon document root",
+          "Description": "Alpine Linux busybox-extras-openrc 1.38.0-r8 starts BusyBox httpd without an explicit document root or reduced-privilege user when HTTPD_OPTS is unset. In the validated standard OpenRC boot path, the service runs as UID/GID 0 with / as its working directory and listens on port 80. Because BusyBox uses its current directory as the default HTTP home, an unauthenticated network client can retrieve URL-addressable files and special filesystem objects that the root process can open.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-552"
+          ],
+          "VendorSeverity": {
+            "redhat": 3
+          },
+          "CVSS": {
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+              "V3Score": 7.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-140044",
+            "https://fluidattacks.com/advisories/pulp",
+            "https://gitlab.alpinelinux.org/alpine/aports/-/blob/06463674236653aa3ba0795479b04675c29e668c/main/busybox/httpd.initd",
+            "https://gitlab.alpinelinux.org/alpine/aports/-/commit/670c4c332e98ff2e88db95867c088c82161d1cf5",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-140044",
+            "https://pkgs.alpinelinux.org/package/edge/main/x86_64/busybox-extras-openrc",
+            "https://www.cve.org/CVERecord?id=CVE-2026-140044"
+          ],
+          "PublishedDate": "2026-12-01T18:17:26.577Z",
+          "LastModifiedDate": "2026-12-01T22:17:59.123Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-38754",
+          "PkgID": "busybox@1.37.0-r31",
+          "PkgName": "busybox",
+          "PkgIdentifier": {
+            "PURL": "pkg:apk/alpine/busybox@1.37.0-r31?arch=x86_64\u0026distro=3.24.4",
+            "UID": "e856695ff3d047e0"
+          },
+          "InstalledVersion": "1.37.0-r31",
+          "FixedVersion": "1.37.0-r33",
+          "Status": "fixed",
+          "Layer": {
+            "Digest": "sha256:881fc932939efef04ca120ad44bbd2c0917851eb247aa4995428afb1e80ede17",
+            "DiffID": "sha256:75f1d9657d880da5f75298e8f40e9928bb6e260c50d26f97af196845307e3064"
+          },
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-38754",
+          "DataSource": {
+            "ID": "alpine",
+            "Name": "Alpine Secdb",
+            "URL": "https://secdb.alpinelinux.org/"
+          },
+          "Title": "busybox: Busybox: Denial of Service via heap overflow in ifsbreakup() function",
+          "Description": "A heap overflow in the ifsbreakup() function (shell/ash.c) of Busybox v1.38.0 allows attackers to cause a Denial of Service (DoS) via supplying a crafted input.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-125",
+            "CWE-122"
+          ],
+          "VendorSeverity": {
+            "azure": 3,
+            "redhat": 3
+          },
+          "CVSS": {
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-38754",
+            "https://busybox.net",
+            "https://lists.busybox.net/pipermail/busybox/2026-June/092353.html",
+            "https://lists.busybox.net/pipermail/busybox/2026-June/092360.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-38754",
+            "https://www.cve.org/CVERecord?id=CVE-2026-38754"
+          ],
+          "PublishedDate": "2026-07-15T22:16:47.233Z",
+          "LastModifiedDate": "2026-07-22T15:16:54.52Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-140044",
+          "PkgID": "busybox-binsh@1.37.0-r31",
+          "PkgName": "busybox-binsh",
+          "PkgIdentifier": {
+            "PURL": "pkg:apk/alpine/busybox-binsh@1.37.0-r31?arch=x86_64\u0026distro=3.24.4",
+            "UID": "a31b8d30193dd651"
+          },
+          "InstalledVersion": "1.37.0-r31",
+          "FixedVersion": "1.37.0-r32",
+          "Status": "fixed",
+          "Layer": {
+            "Digest": "sha256:881fc932939efef04ca120ad44bbd2c0917851eb247aa4995428afb1e80ede17",
+            "DiffID": "sha256:75f1d9657d880da5f75298e8f40e9928bb6e260c50d26f97af196845307e3064"
+          },
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-140044",
+          "DataSource": {
+            "ID": "alpine",
+            "Name": "Alpine Secdb",
+            "URL": "https://secdb.alpinelinux.org/"
+          },
+          "Title": "busybox: BusyBox: Information disclosure via unconfigured HTTP daemon document root",
+          "Description": "Alpine Linux busybox-extras-openrc 1.38.0-r8 starts BusyBox httpd without an explicit document root or reduced-privilege user when HTTPD_OPTS is unset. In the validated standard OpenRC boot path, the service runs as UID/GID 0 with / as its working directory and listens on port 80. Because BusyBox uses its current directory as the default HTTP home, an unauthenticated network client can retrieve URL-addressable files and special filesystem objects that the root process can open.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-552"
+          ],
+          "VendorSeverity": {
+            "redhat": 3
+          },
+          "CVSS": {
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+              "V3Score": 7.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-140044",
+            "https://fluidattacks.com/advisories/pulp",
+            "https://gitlab.alpinelinux.org/alpine/aports/-/blob/06463674236653aa3ba0795479b04675c29e668c/main/busybox/httpd.initd",
+            "https://gitlab.alpinelinux.org/alpine/aports/-/commit/670c4c332e98ff2e88db95867c088c82161d1cf5",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-140044",
+            "https://pkgs.alpinelinux.org/package/edge/main/x86_64/busybox-extras-openrc",
+            "https://www.cve.org/CVERecord?id=CVE-2026-140044"
+          ],
+          "PublishedDate": "2026-12-01T18:17:26.577Z",
+          "LastModifiedDate": "2026-12-01T22:17:59.123Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-38754",
+          "PkgID": "busybox-binsh@1.37.0-r31",
+          "PkgName": "busybox-binsh",
+          "PkgIdentifier": {
+            "PURL": "pkg:apk/alpine/busybox-binsh@1.37.0-r31?arch=x86_64\u0026distro=3.24.4",
+            "UID": "a31b8d30193dd651"
+          },
+          "InstalledVersion": "1.37.0-r31",
+          "FixedVersion": "1.37.0-r33",
+          "Status": "fixed",
+          "Layer": {
+            "Digest": "sha256:881fc932939efef04ca120ad44bbd2c0917851eb247aa4995428afb1e80ede17",
+            "DiffID": "sha256:75f1d9657d880da5f75298e8f40e9928bb6e260c50d26f97af196845307e3064"
+          },
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-38754",
+          "DataSource": {
+            "ID": "alpine",
+            "Name": "Alpine Secdb",
+            "URL": "https://secdb.alpinelinux.org/"
+          },
+          "Title": "busybox: Busybox: Denial of Service via heap overflow in ifsbreakup() function",
+          "Description": "A heap overflow in the ifsbreakup() function (shell/ash.c) of Busybox v1.38.0 allows attackers to cause a Denial of Service (DoS) via supplying a crafted input.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-125",
+            "CWE-122"
+          ],
+          "VendorSeverity": {
+            "azure": 3,
+            "redhat": 3
+          },
+          "CVSS": {
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-38754",
+            "https://busybox.net",
+            "https://lists.busybox.net/pipermail/busybox/2026-June/092353.html",
+            "https://lists.busybox.net/pipermail/busybox/2026-June/092360.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-38754",
+            "https://www.cve.org/CVERecord?id=CVE-2026-38754"
+          ],
+          "PublishedDate": "2026-07-15T22:16:47.233Z",
+          "LastModifiedDate": "2026-07-22T15:16:54.52Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-107494",
+          "PkgID": "libcrypto3@3.5.9-r0",
+          "PkgName": "libcrypto3",
+          "PkgIdentifier": {
+            "PURL": "pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64\u0026distro=3.24.4",
+            "UID": "878a4ce17c54d7b6"
+          },
+          "InstalledVersion": "3.5.9-r0",
+          "FixedVersion": "3.5.10-r0",
+          "Status": "fixed",
+          "Layer": {
+            "Digest": "sha256:881fc932939efef04ca120ad44bbd2c0917851eb247aa4995428afb1e80ede17",
+            "DiffID": "sha256:75f1d9657d880da5f75298e8f40e9928bb6e260c50d26f97af196845307e3064"
+          },
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-107494",
+          "DataSource": {
+            "ID": "alpine",
+            "Name": "Alpine Secdb",
+            "URL": "https://secdb.alpinelinux.org/"
+          },
+          "Title": "openssl: OpenSSL: Denial of Service via unbounded QUIC frame queueing",
+          "Description": "Issue summary: The QUIC stack queues a RETIRE_CONNECTION_ID frame also for\nretransmitted NEW_CONNECTION_ID frames. This allows a remote malicious\nQUIC stack to queue an unlimited number of RETIRE_CONNECTION_ID frames.\n\nImpact summary: A malicious remote QUIC peer can trigger an out-of-memory\ncondition causing a Denial of Service.\n\nCWE: CWE-770: Allocation of Resources Without Limits or Throttling\n\nDescription: The earlier fix for CVE-2026-84784 was not complete. It\nfailed to ignore retransmissions of the NEW_CONNECTION_ID frame. The QUIC\nimplementation created and inserted a RETIRE_CONNECTION_ID frame for every\nretransmitted NEW_CONNECTION_ID frame it received and there was no limit\non how many RETIRE_CONNECTION_ID frames were queued.\n\nThis issue allows a malicious remote QUIC stack to trigger an unbounded\nallocation of memory and eventually an out-of-memory (OOM) condition.\n\nFIPS impact: no\nThe FIPS module is not affected as the QUIC implementation is outside the\nOpenSSL FIPS module boundary.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-770"
+          ],
+          "VendorSeverity": {
+            "alma": 3,
+            "amazon": 2,
+            "julia": 3,
+            "oracle-oval": 3,
+            "redhat": 3,
+            "rocky": 3,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "julia": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:111466",
+            "https://access.redhat.com/security/cve/CVE-2026-107494",
+            "https://bugzilla.redhat.com/2570341",
+            "https://bugzilla.redhat.com/2570545",
+            "https://bugzilla.redhat.com/2570663",
+            "https://bugzilla.redhat.com/2570988",
+            "https://bugzilla.redhat.com/2571133",
+            "https://bugzilla.redhat.com/2574243",
+            "https://bugzilla.redhat.com/2574244",
+            "https://bugzilla.redhat.com/2574245",
+            "https://bugzilla.redhat.com/2575874",
+            "https://bugzilla.redhat.com/2576155",
+            "https://bugzilla.redhat.com/2576156",
+            "https://bugzilla.redhat.com/2577810",
+            "https://bugzilla.redhat.com/2583159",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2570341",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2570545",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2570663",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2570988",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2571133",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2574243",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2574244",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2574245",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2575874",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2576155",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2576156",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2577810",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2583159",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107493",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107494",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107496",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-121482",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-124709",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-35190",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-84785",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-84786",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-88822",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-88823",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
+            "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+            "https://errata.rockylinux.org/RLSA-2026:111466",
+            "https://github.com/advisories/GHSA-9x26-7724-x23j",
+            "https://github.com/openssl/openssl/commit/734c6cd7444bdbf589bfec917e47598c1b21ddd3",
+            "https://github.com/openssl/openssl/commit/c94e74a0d6273109ac86ad98ce42354c60499d1d",
+            "https://github.com/openssl/openssl/commit/dec00b87a89e8f81cef0e50cbbecdfad4d377849",
+            "https://github.com/openssl/openssl/pull/33544",
+            "https://issues.redhat.com/browse/RHEL-289840",
+            "https://linux.oracle.com/cve/CVE-2026-107494.html",
+            "https://linux.oracle.com/errata/ELSA-2026-111468.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-107494",
+            "https://openssl-library.org/news/secadv/20261124.txt",
+            "https://ubuntu.com/security/notices/USN-9466-1",
+            "https://www.cve.org/CVERecord?id=CVE-2026-107494"
+          ],
+          "PublishedDate": "2026-11-18T12:17:01.347Z",
+          "LastModifiedDate": "2026-11-24T12:17:15.133Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-124709",
+          "PkgID": "libcrypto3@3.5.9-r0",
+          "PkgName": "libcrypto3",
+          "PkgIdentifier": {
+            "PURL": "pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64\u0026distro=3.24.4",
+            "UID": "878a4ce17c54d7b6"
+          },
+          "InstalledVersion": "3.5.9-r0",
+          "FixedVersion": "3.5.9-r2",
+          "Status": "fixed",
+          "Layer": {
+            "Digest": "sha256:881fc932939efef04ca120ad44bbd2c0917851eb247aa4995428afb1e80ede17",
+            "DiffID": "sha256:75f1d9657d880da5f75298e8f40e9928bb6e260c50d26f97af196845307e3064"
+          },
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-124709",
+          "DataSource": {
+            "ID": "alpine",
+            "Name": "Alpine Secdb",
+            "URL": "https://secdb.alpinelinux.org/"
+          },
+          "Title": "openssl: openssl: Denial of Service via memory leak in QUIC stream handling",
+          "Description": "Issue summary: A QUIC server that rejects a stream opened by the peer may\nretain that stream's state for the lifetime of the connection if the peer\nresets the stream before the rejection is signalled, even though the peer's\nstream credit is returned.\n\nImpact summary: A remote client that completes a QUIC handshake can repeatedly\nopen and reset streams, causing server memory to grow without bound until the\nprocess runs out of memory and every connection on it is lost. This is a\nDenial of Service.\n\nCWE: CWE-401: Missing Release of Memory after Effective Lifetime\n\nDescription: QUIC servers track each stream the peer opens. When the incoming\nstream policy rejects a stream, OpenSSL schedules a STOP_SENDING frame, marks\nthe stream deleted and returns the peer's stream credit. A deleted stream is\ncollected only once its receive part is fully drained, which for a rejected\nstream means the STOP_SENDING has been acknowledged. If the peer sends\nRESET_STREAM first, the reset cancels the pending STOP_SENDING, so it is never\nsent or acknowledged and the stream is never collected.\n\nThe default configuration reaches this path. Once a connection has a default\nstream, meaning the application has read from or written to the connection as\nthe tutorial server does, the effective incoming stream policy rejects streams\nthe application does not accept. Applications that set the REJECT policy\nexplicitly are affected too.\n\nEach retained stream costs about 300 bytes, and the peer's stream credit\nwindow paces how quickly they accumulate. A client that keeps the connection\nopen and keeps opening and resetting streams grows server memory without\nbound. The severity is Low because growth is slow, needs a long-lived\nconnection, and causes no memory corruption or disclosure.\n\nFIPS impact: no\nThe affected code is outside the FIPS module boundary.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-401"
+          ],
+          "VendorSeverity": {
+            "alma": 3,
+            "julia": 3,
+            "oracle-oval": 3,
+            "photon": 3,
+            "redhat": 3,
+            "rocky": 3,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "julia": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:111466",
+            "https://access.redhat.com/security/cve/CVE-2026-124709",
+            "https://bugzilla.redhat.com/2570341",
+            "https://bugzilla.redhat.com/2570545",
+            "https://bugzilla.redhat.com/2570663",
+            "https://bugzilla.redhat.com/2570988",
+            "https://bugzilla.redhat.com/2571133",
+            "https://bugzilla.redhat.com/2574243",
+            "https://bugzilla.redhat.com/2574244",
+            "https://bugzilla.redhat.com/2574245",
+            "https://bugzilla.redhat.com/2575874",
+            "https://bugzilla.redhat.com/2576155",
+            "https://bugzilla.redhat.com/2576156",
+            "https://bugzilla.redhat.com/2577810",
+            "https://bugzilla.redhat.com/2583159",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2570341",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2570545",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2570663",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2570988",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2571133",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2574243",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2574244",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2574245",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2575874",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2576155",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2576156",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2577810",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2583159",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107493",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107494",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107496",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-121482",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-124709",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-35190",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-84785",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-84786",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-88822",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-88823",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
+            "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+            "https://errata.rockylinux.org/RLSA-2026:111466",
+            "https://github.com/advisories/GHSA-v2xh-2vwr-xq7g",
+            "https://github.com/openssl/openssl/commit/22291a6af12f158fbb13bfbd572a33dbdbf290d2",
+            "https://github.com/openssl/openssl/commit/ead311df1037e7994a6d86c7e862d71ad59c52c7",
+            "https://github.com/openssl/openssl/commit/f3acb0a3328046741479482c51cec815839e1b05",
+            "https://issues.redhat.com/browse/RHEL-289840",
+            "https://linux.oracle.com/cve/CVE-2026-124709.html",
+            "https://linux.oracle.com/errata/ELSA-2026-111468.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-124709",
+            "https://openssl-library.org/news/secadv/20261117.txt",
+            "https://ubuntu.com/security/notices/USN-9466-1",
+            "https://www.cve.org/CVERecord?id=CVE-2026-124709"
+          ],
+          "PublishedDate": "2026-11-17T09:17:27.227Z",
+          "LastModifiedDate": "2026-11-17T22:17:22.377Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-107494",
+          "PkgID": "libssl3@3.5.9-r0",
+          "PkgName": "libssl3",
+          "PkgIdentifier": {
+            "PURL": "pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64\u0026distro=3.24.4",
+            "UID": "273a1071b46afa77"
+          },
+          "InstalledVersion": "3.5.9-r0",
+          "FixedVersion": "3.5.10-r0",
+          "Status": "fixed",
+          "Layer": {
+            "Digest": "sha256:881fc932939efef04ca120ad44bbd2c0917851eb247aa4995428afb1e80ede17",
+            "DiffID": "sha256:75f1d9657d880da5f75298e8f40e9928bb6e260c50d26f97af196845307e3064"
+          },
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-107494",
+          "DataSource": {
+            "ID": "alpine",
+            "Name": "Alpine Secdb",
+            "URL": "https://secdb.alpinelinux.org/"
+          },
+          "Title": "openssl: OpenSSL: Denial of Service via unbounded QUIC frame queueing",
+          "Description": "Issue summary: The QUIC stack queues a RETIRE_CONNECTION_ID frame also for\nretransmitted NEW_CONNECTION_ID frames. This allows a remote malicious\nQUIC stack to queue an unlimited number of RETIRE_CONNECTION_ID frames.\n\nImpact summary: A malicious remote QUIC peer can trigger an out-of-memory\ncondition causing a Denial of Service.\n\nCWE: CWE-770: Allocation of Resources Without Limits or Throttling\n\nDescription: The earlier fix for CVE-2026-84784 was not complete. It\nfailed to ignore retransmissions of the NEW_CONNECTION_ID frame. The QUIC\nimplementation created and inserted a RETIRE_CONNECTION_ID frame for every\nretransmitted NEW_CONNECTION_ID frame it received and there was no limit\non how many RETIRE_CONNECTION_ID frames were queued.\n\nThis issue allows a malicious remote QUIC stack to trigger an unbounded\nallocation of memory and eventually an out-of-memory (OOM) condition.\n\nFIPS impact: no\nThe FIPS module is not affected as the QUIC implementation is outside the\nOpenSSL FIPS module boundary.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-770"
+          ],
+          "VendorSeverity": {
+            "alma": 3,
+            "amazon": 2,
+            "julia": 3,
+            "oracle-oval": 3,
+            "redhat": 3,
+            "rocky": 3,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "julia": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:111466",
+            "https://access.redhat.com/security/cve/CVE-2026-107494",
+            "https://bugzilla.redhat.com/2570341",
+            "https://bugzilla.redhat.com/2570545",
+            "https://bugzilla.redhat.com/2570663",
+            "https://bugzilla.redhat.com/2570988",
+            "https://bugzilla.redhat.com/2571133",
+            "https://bugzilla.redhat.com/2574243",
+            "https://bugzilla.redhat.com/2574244",
+            "https://bugzilla.redhat.com/2574245",
+            "https://bugzilla.redhat.com/2575874",
+            "https://bugzilla.redhat.com/2576155",
+            "https://bugzilla.redhat.com/2576156",
+            "https://bugzilla.redhat.com/2577810",
+            "https://bugzilla.redhat.com/2583159",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2570341",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2570545",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2570663",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2570988",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2571133",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2574243",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2574244",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2574245",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2575874",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2576155",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2576156",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2577810",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2583159",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107493",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107494",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107496",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-121482",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-124709",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-35190",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-84785",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-84786",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-88822",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-88823",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
+            "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+            "https://errata.rockylinux.org/RLSA-2026:111466",
+            "https://github.com/advisories/GHSA-9x26-7724-x23j",
+            "https://github.com/openssl/openssl/commit/734c6cd7444bdbf589bfec917e47598c1b21ddd3",
+            "https://github.com/openssl/openssl/commit/c94e74a0d6273109ac86ad98ce42354c60499d1d",
+            "https://github.com/openssl/openssl/commit/dec00b87a89e8f81cef0e50cbbecdfad4d377849",
+            "https://github.com/openssl/openssl/pull/33544",
+            "https://issues.redhat.com/browse/RHEL-289840",
+            "https://linux.oracle.com/cve/CVE-2026-107494.html",
+            "https://linux.oracle.com/errata/ELSA-2026-111468.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-107494",
+            "https://openssl-library.org/news/secadv/20261124.txt",
+            "https://ubuntu.com/security/notices/USN-9466-1",
+            "https://www.cve.org/CVERecord?id=CVE-2026-107494"
+          ],
+          "PublishedDate": "2026-11-18T12:17:01.347Z",
+          "LastModifiedDate": "2026-11-24T12:17:15.133Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-124709",
+          "PkgID": "libssl3@3.5.9-r0",
+          "PkgName": "libssl3",
+          "PkgIdentifier": {
+            "PURL": "pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64\u0026distro=3.24.4",
+            "UID": "273a1071b46afa77"
+          },
+          "InstalledVersion": "3.5.9-r0",
+          "FixedVersion": "3.5.9-r2",
+          "Status": "fixed",
+          "Layer": {
+            "Digest": "sha256:881fc932939efef04ca120ad44bbd2c0917851eb247aa4995428afb1e80ede17",
+            "DiffID": "sha256:75f1d9657d880da5f75298e8f40e9928bb6e260c50d26f97af196845307e3064"
+          },
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-124709",
+          "DataSource": {
+            "ID": "alpine",
+            "Name": "Alpine Secdb",
+            "URL": "https://secdb.alpinelinux.org/"
+          },
+          "Title": "openssl: openssl: Denial of Service via memory leak in QUIC stream handling",
+          "Description": "Issue summary: A QUIC server that rejects a stream opened by the peer may\nretain that stream's state for the lifetime of the connection if the peer\nresets the stream before the rejection is signalled, even though the peer's\nstream credit is returned.\n\nImpact summary: A remote client that completes a QUIC handshake can repeatedly\nopen and reset streams, causing server memory to grow without bound until the\nprocess runs out of memory and every connection on it is lost. This is a\nDenial of Service.\n\nCWE: CWE-401: Missing Release of Memory after Effective Lifetime\n\nDescription: QUIC servers track each stream the peer opens. When the incoming\nstream policy rejects a stream, OpenSSL schedules a STOP_SENDING frame, marks\nthe stream deleted and returns the peer's stream credit. A deleted stream is\ncollected only once its receive part is fully drained, which for a rejected\nstream means the STOP_SENDING has been acknowledged. If the peer sends\nRESET_STREAM first, the reset cancels the pending STOP_SENDING, so it is never\nsent or acknowledged and the stream is never collected.\n\nThe default configuration reaches this path. Once a connection has a default\nstream, meaning the application has read from or written to the connection as\nthe tutorial server does, the effective incoming stream policy rejects streams\nthe application does not accept. Applications that set the REJECT policy\nexplicitly are affected too.\n\nEach retained stream costs about 300 bytes, and the peer's stream credit\nwindow paces how quickly they accumulate. A client that keeps the connection\nopen and keeps opening and resetting streams grows server memory without\nbound. The severity is Low because growth is slow, needs a long-lived\nconnection, and causes no memory corruption or disclosure.\n\nFIPS impact: no\nThe affected code is outside the FIPS module boundary.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-401"
+          ],
+          "VendorSeverity": {
+            "alma": 3,
+            "julia": 3,
+            "oracle-oval": 3,
+            "photon": 3,
+            "redhat": 3,
+            "rocky": 3,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "julia": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:111466",
+            "https://access.redhat.com/security/cve/CVE-2026-124709",
+            "https://bugzilla.redhat.com/2570341",
+            "https://bugzilla.redhat.com/2570545",
+            "https://bugzilla.redhat.com/2570663",
+            "https://bugzilla.redhat.com/2570988",
+            "https://bugzilla.redhat.com/2571133",
+            "https://bugzilla.redhat.com/2574243",
+            "https://bugzilla.redhat.com/2574244",
+            "https://bugzilla.redhat.com/2574245",
+            "https://bugzilla.redhat.com/2575874",
+            "https://bugzilla.redhat.com/2576155",
+            "https://bugzilla.redhat.com/2576156",
+            "https://bugzilla.redhat.com/2577810",
+            "https://bugzilla.redhat.com/2583159",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2570341",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2570545",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2570663",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2570988",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2571133",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2574243",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2574244",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2574245",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2575874",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2576155",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2576156",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2577810",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2583159",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107493",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107494",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107496",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-121482",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-124709",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-35190",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-84785",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-84786",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-88822",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-88823",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
+            "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+            "https://errata.rockylinux.org/RLSA-2026:111466",
+            "https://github.com/advisories/GHSA-v2xh-2vwr-xq7g",
+            "https://github.com/openssl/openssl/commit/22291a6af12f158fbb13bfbd572a33dbdbf290d2",
+            "https://github.com/openssl/openssl/commit/ead311df1037e7994a6d86c7e862d71ad59c52c7",
+            "https://github.com/openssl/openssl/commit/f3acb0a3328046741479482c51cec815839e1b05",
+            "https://issues.redhat.com/browse/RHEL-289840",
+            "https://linux.oracle.com/cve/CVE-2026-124709.html",
+            "https://linux.oracle.com/errata/ELSA-2026-111468.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-124709",
+            "https://openssl-library.org/news/secadv/20261117.txt",
+            "https://ubuntu.com/security/notices/USN-9466-1",
+            "https://www.cve.org/CVERecord?id=CVE-2026-124709"
+          ],
+          "PublishedDate": "2026-11-17T09:17:27.227Z",
+          "LastModifiedDate": "2026-11-17T22:17:22.377Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-11979",
+          "PkgID": "libxml2@2.13.9-r3",
+          "PkgName": "libxml2",
+          "PkgIdentifier": {
+            "PURL": "pkg:apk/alpine/libxml2@2.13.9-r3?arch=x86_64\u0026distro=3.24.4",
+            "UID": "9e80054ec2a5b3b7"
+          },
+          "InstalledVersion": "2.13.9-r3",
+          "FixedVersion": "2.13.9-r5",
+          "Status": "fixed",
+          "Layer": {
+            "Digest": "sha256:f3480f811e2432dafc8277fadfd73e9355daf38eba34a0c870be16e3367851a1",
+            "DiffID": "sha256:223695c91f76e7920cf2d55b8e4e56d3fa4818b5e292a98ea9c1baae615fc9eb"
+          },
+          "SeveritySource": "nvd",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-11979",
+          "DataSource": {
+            "ID": "alpine",
+            "Name": "Alpine Secdb",
+            "URL": "https://secdb.alpinelinux.org/"
+          },
+          "Title": "libxml2: libxml2: Arbitrary code execution in xmlcatalog utility via buffer overflow",
+          "Description": "libxml2 is vulnerable to multiple stack-based buffer overflows in the xmlcatalog utility when running in --shell mode. The usershell() function processes user input using fixed-size stack buffers without proper bounds checking.\nBy supplying an overly long input line, an attacker can overflow internal buffers (command, arg, and argv) during input parsing. This results in memory corruption within the stack frame.\nSuccessful exploitation may cause a crash or potentially allow arbitrary code execution in the context of the xmlcatalog process.\n\nThis issue has been fixed in the commit c2e233fc.\n\nNOTE:\nThe maintainers of this project did not agree that this issue is a vulnerability and considered it a bug.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-121"
+          ],
+          "VendorSeverity": {
+            "alma": 3,
+            "amazon": 2,
+            "nvd": 3,
+            "oracle-oval": 3,
+            "photon": 3,
+            "redhat": 2,
+            "rocky": 3
+          },
+          "CVSS": {
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+              "V3Score": 7.8
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 5.9
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:98468",
+            "https://access.redhat.com/security/cve/CVE-2026-11979",
+            "https://bugzilla.redhat.com/2491354",
+            "https://bugzilla.redhat.com/2494191",
+            "https://bugzilla.redhat.com/2528986",
+            "https://bugzilla.redhat.com/2528987",
+            "https://bugzilla.redhat.com/2528989",
+            "https://bugzilla.redhat.com/2528990",
+            "https://bugzilla.redhat.com/2528992",
+            "https://bugzilla.redhat.com/2529697",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2491354",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2494191",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2528986",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2528987",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2528989",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2528990",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2528992",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2529697",
+            "https://cert.pl/en/posts/2026/06/CVE-2026-11979",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-11979",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-6653",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-74860",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86138",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86140",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86142",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86143",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86144",
+            "https://errata.almalinux.org/9/ALSA-2026-98468.html",
+            "https://errata.rockylinux.org/RLSA-2026:98468",
+            "https://gitlab.gnome.org/GNOME/libxml2/-/commit/c2e233fc1b341685fc99621b2768b503f777a72e",
+            "https://linux.oracle.com/cve/CVE-2026-11979.html",
+            "https://linux.oracle.com/errata/ELSA-2026-98572.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-11979",
+            "https://www.cve.org/CVERecord?id=CVE-2026-11979"
+          ],
+          "PublishedDate": "2026-06-29T14:16:40.593Z",
+          "LastModifiedDate": "2026-10-25T21:10:00.77Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-86138",
+          "PkgID": "libxml2@2.13.9-r3",
+          "PkgName": "libxml2",
+          "PkgIdentifier": {
+            "PURL": "pkg:apk/alpine/libxml2@2.13.9-r3?arch=x86_64\u0026distro=3.24.4",
+            "UID": "9e80054ec2a5b3b7"
+          },
+          "InstalledVersion": "2.13.9-r3",
+          "FixedVersion": "2.13.9-r4",
+          "Status": "fixed",
+          "Layer": {
+            "Digest": "sha256:f3480f811e2432dafc8277fadfd73e9355daf38eba34a0c870be16e3367851a1",
+            "DiffID": "sha256:223695c91f76e7920cf2d55b8e4e56d3fa4818b5e292a98ea9c1baae615fc9eb"
+          },
+          "SeveritySource": "nvd",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-86138",
+          "DataSource": {
+            "ID": "alpine",
+            "Name": "Alpine Secdb",
+            "URL": "https://secdb.alpinelinux.org/"
+          },
+          "Title": "libxml2: libxml2: Arbitrary code execution via heap-based buffer overflow",
+          "Description": "In libxml2 before 2.15.4, xmlDictAddQString in dict.c has an integer overflow and resultant heap-based buffer overflow.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-190"
+          ],
+          "VendorSeverity": {
+            "alma": 3,
+            "amazon": 2,
+            "azure": 2,
+            "julia": 3,
+            "nvd": 3,
+            "oracle-oval": 3,
+            "photon": 3,
+            "redhat": 2,
+            "rocky": 3,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "julia": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+              "V3Score": 7.8
+            },
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+              "V3Score": 7.8
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:L",
+              "V3Score": 6.9
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:98468",
+            "https://access.redhat.com/security/cve/CVE-2026-86138",
+            "https://bugzilla.redhat.com/2491354",
+            "https://bugzilla.redhat.com/2494191",
+            "https://bugzilla.redhat.com/2528986",
+            "https://bugzilla.redhat.com/2528987",
+            "https://bugzilla.redhat.com/2528989",
+            "https://bugzilla.redhat.com/2528990",
+            "https://bugzilla.redhat.com/2528992",
+            "https://bugzilla.redhat.com/2529697",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2491354",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2494191",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2528986",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2528987",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2528989",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2528990",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2528992",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2529697",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-11979",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-6653",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-74860",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86138",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86140",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86142",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86143",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86144",
+            "https://errata.almalinux.org/9/ALSA-2026-98468.html",
+            "https://errata.rockylinux.org/RLSA-2026:98468",
+            "https://github.com/GNOME/libxml2/commit/a4cba4b5b5a8c42e155ed42d2d2a44955465a2e4",
+            "https://github.com/GNOME/libxml2/compare/v2.15.3...v2.15.4",
+            "https://github.com/advisories/GHSA-v4gg-2cxp-fc23",
+            "https://linux.oracle.com/cve/CVE-2026-86138.html",
+            "https://linux.oracle.com/errata/ELSA-2026-98468.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-86138",
+            "https://ubuntu.com/security/notices/USN-8910-1",
+            "https://www.cve.org/CVERecord?id=CVE-2026-86138"
+          ],
+          "PublishedDate": "2026-09-05T05:17:12.6Z",
+          "LastModifiedDate": "2026-09-15T19:40:47.56Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-86139",
+          "PkgID": "libxml2@2.13.9-r3",
+          "PkgName": "libxml2",
+          "PkgIdentifier": {
+            "PURL": "pkg:apk/alpine/libxml2@2.13.9-r3?arch=x86_64\u0026distro=3.24.4",
+            "UID": "9e80054ec2a5b3b7"
+          },
+          "InstalledVersion": "2.13.9-r3",
+          "FixedVersion": "2.13.9-r4",
+          "Status": "fixed",
+          "Layer": {
+            "Digest": "sha256:f3480f811e2432dafc8277fadfd73e9355daf38eba34a0c870be16e3367851a1",
+            "DiffID": "sha256:223695c91f76e7920cf2d55b8e4e56d3fa4818b5e292a98ea9c1baae615fc9eb"
+          },
+          "SeveritySource": "nvd",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-86139",
+          "DataSource": {
+            "ID": "alpine",
+            "Name": "Alpine Secdb",
+            "URL": "https://secdb.alpinelinux.org/"
+          },
+          "Title": "libxml2: libxml2: Integer overflow in xmlURIEscapeStr may lead to arbitrary code execution",
+          "Description": "In libxml2 before 2.15.4, xmlURIEscapeStr in uri.c has an integer overflow.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-190"
+          ],
+          "VendorSeverity": {
+            "julia": 3,
+            "nvd": 3,
+            "photon": 3,
+            "redhat": 2,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "julia": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+              "V3Score": 7.8
+            },
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+              "V3Score": 7.8
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:L",
+              "V3Score": 6.9
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-86139",
+            "https://github.com/GNOME/libxml2/commit/8edbbdb09f24d26a2f900141fddc2b9d014f53b0",
+            "https://github.com/GNOME/libxml2/compare/v2.15.3...v2.15.4",
+            "https://github.com/advisories/GHSA-xvw4-gjw8-rw38",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-86139",
+            "https://ubuntu.com/security/notices/USN-8910-1",
+            "https://www.cve.org/CVERecord?id=CVE-2026-86139"
+          ],
+          "PublishedDate": "2026-09-05T05:17:12.73Z",
+          "LastModifiedDate": "2026-09-15T19:39:45.267Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-86140",
+          "PkgID": "libxml2@2.13.9-r3",
+          "PkgName": "libxml2",
+          "PkgIdentifier": {
+            "PURL": "pkg:apk/alpine/libxml2@2.13.9-r3?arch=x86_64\u0026distro=3.24.4",
+            "UID": "9e80054ec2a5b3b7"
+          },
+          "InstalledVersion": "2.13.9-r3",
+          "FixedVersion": "2.13.9-r4",
+          "Status": "fixed",
+          "Layer": {
+            "Digest": "sha256:f3480f811e2432dafc8277fadfd73e9355daf38eba34a0c870be16e3367851a1",
+            "DiffID": "sha256:223695c91f76e7920cf2d55b8e4e56d3fa4818b5e292a98ea9c1baae615fc9eb"
+          },
+          "SeveritySource": "nvd",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-86140",
+          "DataSource": {
+            "ID": "alpine",
+            "Name": "Alpine Secdb",
+            "URL": "https://secdb.alpinelinux.org/"
+          },
+          "Title": "libxml2: libxml2: Arbitrary code execution via stack-based buffer overflow in xmlSnprintfElements",
+          "Description": "In libxml2 before 2.15.4, xmlSnprintfElements in valid.c has a strcat stack-based buffer overflow.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-121"
+          ],
+          "VendorSeverity": {
+            "alma": 3,
+            "amazon": 2,
+            "azure": 3,
+            "julia": 3,
+            "nvd": 3,
+            "oracle-oval": 3,
+            "photon": 3,
+            "redhat": 3,
+            "rocky": 3,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "julia": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+              "V3Score": 7.8
+            },
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+              "V3Score": 7.8
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+              "V3Score": 7.4
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:98468",
+            "https://access.redhat.com/security/cve/CVE-2026-86140",
+            "https://bugzilla.redhat.com/2491354",
+            "https://bugzilla.redhat.com/2494191",
+            "https://bugzilla.redhat.com/2528986",
+            "https://bugzilla.redhat.com/2528987",
+            "https://bugzilla.redhat.com/2528989",
+            "https://bugzilla.redhat.com/2528990",
+            "https://bugzilla.redhat.com/2528992",
+            "https://bugzilla.redhat.com/2529697",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2491354",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2494191",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2528986",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2528987",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2528989",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2528990",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2528992",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2529697",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-11979",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-6653",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-74860",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86138",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86140",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86142",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86143",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86144",
+            "https://errata.almalinux.org/9/ALSA-2026-98468.html",
+            "https://errata.rockylinux.org/RLSA-2026:98468",
+            "https://github.com/GNOME/libxml2/commit/d1686f91dbda141a752200419d35639fd6b38340",
+            "https://github.com/GNOME/libxml2/compare/v2.15.3...v2.15.4",
+            "https://github.com/advisories/GHSA-6wmc-mmch-49h7",
+            "https://linux.oracle.com/cve/CVE-2026-86140.html",
+            "https://linux.oracle.com/errata/ELSA-2026-98572.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-86140",
+            "https://ubuntu.com/security/notices/USN-8787-1",
+            "https://www.cve.org/CVERecord?id=CVE-2026-86140"
+          ],
+          "PublishedDate": "2026-09-05T05:17:12.877Z",
+          "LastModifiedDate": "2026-09-15T19:39:17.01Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-86142",
+          "PkgID": "libxml2@2.13.9-r3",
+          "PkgName": "libxml2",
+          "PkgIdentifier": {
+            "PURL": "pkg:apk/alpine/libxml2@2.13.9-r3?arch=x86_64\u0026distro=3.24.4",
+            "UID": "9e80054ec2a5b3b7"
+          },
+          "InstalledVersion": "2.13.9-r3",
+          "FixedVersion": "2.13.9-r4",
+          "Status": "fixed",
+          "Layer": {
+            "Digest": "sha256:f3480f811e2432dafc8277fadfd73e9355daf38eba34a0c870be16e3367851a1",
+            "DiffID": "sha256:223695c91f76e7920cf2d55b8e4e56d3fa4818b5e292a98ea9c1baae615fc9eb"
+          },
+          "SeveritySource": "nvd",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-86142",
+          "DataSource": {
+            "ID": "alpine",
+            "Name": "Alpine Secdb",
+            "URL": "https://secdb.alpinelinux.org/"
+          },
+          "Title": "libxml2: libxml2: Heap-based buffer overflow in xmlXPtrEval due to xpointer length saturation",
+          "Description": "In libxml2 before 2.15.4, there is a heap-based buffer overflow in xmlXPtrEvalXPtrPart because of xmlXPtrEval xpointer length saturation.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-122"
+          ],
+          "VendorSeverity": {
+            "alma": 3,
+            "amazon": 2,
+            "azure": 2,
+            "julia": 3,
+            "nvd": 3,
+            "oracle-oval": 3,
+            "photon": 3,
+            "redhat": 2,
+            "rocky": 3,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "julia": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+              "V3Score": 7.8
+            },
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+              "V3Score": 7.8
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:L",
+              "V3Score": 6.9
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:98468",
+            "https://access.redhat.com/security/cve/CVE-2026-86142",
+            "https://bugzilla.redhat.com/2491354",
+            "https://bugzilla.redhat.com/2494191",
+            "https://bugzilla.redhat.com/2528986",
+            "https://bugzilla.redhat.com/2528987",
+            "https://bugzilla.redhat.com/2528989",
+            "https://bugzilla.redhat.com/2528990",
+            "https://bugzilla.redhat.com/2528992",
+            "https://bugzilla.redhat.com/2529697",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2491354",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2494191",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2528986",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2528987",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2528989",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2528990",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2528992",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2529697",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-11979",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-6653",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-74860",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86138",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86140",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86142",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86143",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86144",
+            "https://errata.almalinux.org/9/ALSA-2026-98468.html",
+            "https://errata.rockylinux.org/RLSA-2026:98468",
+            "https://github.com/GNOME/libxml2/commit/6b3a736c0edc74ceec3d82f5252499d7911b3a58",
+            "https://github.com/GNOME/libxml2/compare/v2.15.3...v2.15.4",
+            "https://github.com/advisories/GHSA-499q-6rmh-w6p7",
+            "https://gitlab.gnome.org/GNOME/libxml2/-/work_items/1113",
+            "https://linux.oracle.com/cve/CVE-2026-86142.html",
+            "https://linux.oracle.com/errata/ELSA-2026-98572.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-86142",
+            "https://ubuntu.com/security/notices/USN-8910-1",
+            "https://www.cve.org/CVERecord?id=CVE-2026-86142"
+          ],
+          "PublishedDate": "2026-09-05T05:17:13.133Z",
+          "LastModifiedDate": "2026-09-15T19:35:48.663Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-86143",
+          "PkgID": "libxml2@2.13.9-r3",
+          "PkgName": "libxml2",
+          "PkgIdentifier": {
+            "PURL": "pkg:apk/alpine/libxml2@2.13.9-r3?arch=x86_64\u0026distro=3.24.4",
+            "UID": "9e80054ec2a5b3b7"
+          },
+          "InstalledVersion": "2.13.9-r3",
+          "FixedVersion": "2.13.9-r4",
+          "Status": "fixed",
+          "Layer": {
+            "Digest": "sha256:f3480f811e2432dafc8277fadfd73e9355daf38eba34a0c870be16e3367851a1",
+            "DiffID": "sha256:223695c91f76e7920cf2d55b8e4e56d3fa4818b5e292a98ea9c1baae615fc9eb"
+          },
+          "SeveritySource": "nvd",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-86143",
+          "DataSource": {
+            "ID": "alpine",
+            "Name": "Alpine Secdb",
+            "URL": "https://secdb.alpinelinux.org/"
+          },
+          "Title": "libxml2: libxml2: Data integrity issues due to integer overflow in write callbacks",
+          "Description": "In xmlIO in libxml2 before 2.15.4, an inconsistency in xmlOutputWriteCallback and xmlBufUse causes negative lengths to reach write callbacks, aka a lack of a check for integer overflow before calling writecallback. This has security relevance for many types of uses of that length value within a callback.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-192"
+          ],
+          "VendorSeverity": {
+            "alma": 3,
+            "amazon": 2,
+            "azure": 2,
+            "julia": 3,
+            "nvd": 3,
+            "oracle-oval": 3,
+            "photon": 3,
+            "redhat": 2,
+            "rocky": 3,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "julia": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:L",
+              "V3Score": 7.3
+            },
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:L",
+              "V3Score": 7.3
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:L",
+              "V3Score": 6.9
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:98468",
+            "https://access.redhat.com/security/cve/CVE-2026-86143",
+            "https://bugzilla.redhat.com/2491354",
+            "https://bugzilla.redhat.com/2494191",
+            "https://bugzilla.redhat.com/2528986",
+            "https://bugzilla.redhat.com/2528987",
+            "https://bugzilla.redhat.com/2528989",
+            "https://bugzilla.redhat.com/2528990",
+            "https://bugzilla.redhat.com/2528992",
+            "https://bugzilla.redhat.com/2529697",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2491354",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2494191",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2528986",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2528987",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2528989",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2528990",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2528992",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2529697",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-11979",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-6653",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-74860",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86138",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86140",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86142",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86143",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86144",
+            "https://errata.almalinux.org/9/ALSA-2026-98468.html",
+            "https://errata.rockylinux.org/RLSA-2026:98468",
+            "https://github.com/GNOME/libxml2/commit/90f293ba74d28b1d570920382e707586f68ebf35",
+            "https://github.com/GNOME/libxml2/compare/v2.15.3...v2.15.4",
+            "https://github.com/advisories/GHSA-r2q6-6v35-773j",
+            "https://gitlab.gnome.org/GNOME/libxml2/-/work_items/1111",
+            "https://linux.oracle.com/cve/CVE-2026-86143.html",
+            "https://linux.oracle.com/errata/ELSA-2026-98572.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-86143",
+            "https://ubuntu.com/security/notices/USN-8910-1",
+            "https://www.cve.org/CVERecord?id=CVE-2026-86143"
+          ],
+          "PublishedDate": "2026-09-05T05:17:13.27Z",
+          "LastModifiedDate": "2026-09-15T19:31:15.857Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-140044",
+          "PkgID": "ssl_client@1.37.0-r31",
+          "PkgName": "ssl_client",
+          "PkgIdentifier": {
+            "PURL": "pkg:apk/alpine/ssl_client@1.37.0-r31?arch=x86_64\u0026distro=3.24.4",
+            "UID": "5fd19bc5f94e17e5"
+          },
+          "InstalledVersion": "1.37.0-r31",
+          "FixedVersion": "1.37.0-r32",
+          "Status": "fixed",
+          "Layer": {
+            "Digest": "sha256:881fc932939efef04ca120ad44bbd2c0917851eb247aa4995428afb1e80ede17",
+            "DiffID": "sha256:75f1d9657d880da5f75298e8f40e9928bb6e260c50d26f97af196845307e3064"
+          },
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-140044",
+          "DataSource": {
+            "ID": "alpine",
+            "Name": "Alpine Secdb",
+            "URL": "https://secdb.alpinelinux.org/"
+          },
+          "Title": "busybox: BusyBox: Information disclosure via unconfigured HTTP daemon document root",
+          "Description": "Alpine Linux busybox-extras-openrc 1.38.0-r8 starts BusyBox httpd without an explicit document root or reduced-privilege user when HTTPD_OPTS is unset. In the validated standard OpenRC boot path, the service runs as UID/GID 0 with / as its working directory and listens on port 80. Because BusyBox uses its current directory as the default HTTP home, an unauthenticated network client can retrieve URL-addressable files and special filesystem objects that the root process can open.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-552"
+          ],
+          "VendorSeverity": {
+            "redhat": 3
+          },
+          "CVSS": {
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+              "V3Score": 7.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-140044",
+            "https://fluidattacks.com/advisories/pulp",
+            "https://gitlab.alpinelinux.org/alpine/aports/-/blob/06463674236653aa3ba0795479b04675c29e668c/main/busybox/httpd.initd",
+            "https://gitlab.alpinelinux.org/alpine/aports/-/commit/670c4c332e98ff2e88db95867c088c82161d1cf5",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-140044",
+            "https://pkgs.alpinelinux.org/package/edge/main/x86_64/busybox-extras-openrc",
+            "https://www.cve.org/CVERecord?id=CVE-2026-140044"
+          ],
+          "PublishedDate": "2026-12-01T18:17:26.577Z",
+          "LastModifiedDate": "2026-12-01T22:17:59.123Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-38754",
+          "PkgID": "ssl_client@1.37.0-r31",
+          "PkgName": "ssl_client",
+          "PkgIdentifier": {
+            "PURL": "pkg:apk/alpine/ssl_client@1.37.0-r31?arch=x86_64\u0026distro=3.24.4",
+            "UID": "5fd19bc5f94e17e5"
+          },
+          "InstalledVersion": "1.37.0-r31",
+          "FixedVersion": "1.37.0-r33",
+          "Status": "fixed",
+          "Layer": {
+            "Digest": "sha256:881fc932939efef04ca120ad44bbd2c0917851eb247aa4995428afb1e80ede17",
+            "DiffID": "sha256:75f1d9657d880da5f75298e8f40e9928bb6e260c50d26f97af196845307e3064"
+          },
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-38754",
+          "DataSource": {
+            "ID": "alpine",
+            "Name": "Alpine Secdb",
+            "URL": "https://secdb.alpinelinux.org/"
+          },
+          "Title": "busybox: Busybox: Denial of Service via heap overflow in ifsbreakup() function",
+          "Description": "A heap overflow in the ifsbreakup() function (shell/ash.c) of Busybox v1.38.0 allows attackers to cause a Denial of Service (DoS) via supplying a crafted input.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-125",
+            "CWE-122"
+          ],
+          "VendorSeverity": {
+            "azure": 3,
+            "redhat": 3
+          },
+          "CVSS": {
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-38754",
+            "https://busybox.net",
+            "https://lists.busybox.net/pipermail/busybox/2026-June/092353.html",
+            "https://lists.busybox.net/pipermail/busybox/2026-June/092360.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-38754",
+            "https://www.cve.org/CVERecord?id=CVE-2026-38754"
+          ],
+          "PublishedDate": "2026-07-15T22:16:47.233Z",
+          "LastModifiedDate": "2026-07-22T15:16:54.52Z"
+        }
+      ]
+    },
+    {
+      "Target": "usr/bin/opencloud",
+      "Class": "lang-pkgs",
+      "Type": "gobinary",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2026-116591",
+          "PkgID": "github.com/klauspost/compress@v1.20.1",
+          "PkgName": "github.com/klauspost/compress",
+          "PkgIdentifier": {
+            "PURL": "pkg:golang/github.com/klauspost/compress@v1.20.1",
+            "UID": "23d4d414eae6b224"
+          },
+          "InstalledVersion": "v1.20.1",
+          "FixedVersion": "1.20.2",
+          "Status": "fixed",
+          "Layer": {
+            "Digest": "sha256:2383699cc2c9c5e1149b04dcc8ae0557fe4c1bcc762f3ad66620051115ce36e9",
+            "DiffID": "sha256:aff5782a08aba236a218b6d9701b612ab3ec27ac32f59815477749b81a668a30"
+          },
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-116591",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory Go",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Ago"
+          },
+          "Title": "github.com/klauspost/compress/zstd: klauspost/compress: Denial of Service via crafted zstd compressed input",
+          "Description": "compress provides various compression algorithms. Prior to 1.20.2, the zstd DecodeAll and streaming decoder paths can panic when a crafted two-block frame reaches huff0.ReadTable with an FSE normalized count of 32768 that readNCount stores in int16 as -32768. The wrapped count allows buildDtable to retain stale fse.Scratch decode-table state from the prior block, and nextFast then derives an out-of-range state and indexes beyond the table instead of returning a decode error. Both blocks are required to preserve and then reuse the stale state, allowing untrusted zstd input to crash an application. This issue is fixed in version 1.20.2.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-190"
+          ],
+          "VendorSeverity": {
+            "alma": 3,
+            "amazon": 3,
+            "azure": 2,
+            "ghsa": 3,
+            "oracle-oval": 3,
+            "redhat": 3,
+            "rocky": 3
+          },
+          "CVSS": {
+            "ghsa": {
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+              "V40Score": 8.7
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:99172",
+            "https://access.redhat.com/security/cve/CVE-2026-116591",
+            "https://advisory.echohq.com/cve/CVE-2026-116591",
+            "https://bugzilla.redhat.com/2561461",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2561461",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-116591",
+            "https://errata.almalinux.org/9/ALSA-2026-99172.html",
+            "https://errata.rockylinux.org/RLSA-2026:99172",
+            "https://github.com/klauspost/compress",
+            "https://github.com/klauspost/compress/commit/7f5d8528720c895a6106f201719f87eb030a565d",
+            "https://github.com/klauspost/compress/releases/tag/v1.20.2",
+            "https://github.com/klauspost/compress/security/advisories/GHSA-fpmh-frq8-7rj8",
+            "https://linux.oracle.com/cve/CVE-2026-116591.html",
+            "https://linux.oracle.com/errata/ELSA-2026-99172.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-116591",
+            "https://www.cve.org/CVERecord?id=CVE-2026-116591"
+          ],
+          "PublishedDate": "2026-10-26T22:16:55.783Z",
+          "LastModifiedDate": "2026-10-27T16:03:45.247Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-97044",
+          "PkgID": "golang.org/x/net@v0.62.0",
+          "PkgName": "golang.org/x/net",
+          "PkgIdentifier": {
+            "PURL": "pkg:golang/golang.org/x/net@v0.62.0",
+            "UID": "ca8ad1f6e6816871"
+          },
+          "InstalledVersion": "v0.62.0",
+          "FixedVersion": "0.64.0",
+          "Status": "fixed",
+          "Layer": {
+            "Digest": "sha256:2383699cc2c9c5e1149b04dcc8ae0557fe4c1bcc762f3ad66620051115ce36e9",
+            "DiffID": "sha256:aff5782a08aba236a218b6d9701b612ab3ec27ac32f59815477749b81a668a30"
+          },
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-97044",
+          "DataSource": {
+            "ID": "govulndb",
+            "Name": "The Go Vulnerability Database",
+            "URL": "https://pkg.go.dev/vuln/"
+          },
+          "Title": "Conversion of Unicode hostnames to ASCII did not limit the maximum siz ...",
+          "Description": "Conversion of Unicode hostnames to ASCII did not limit the maximum size of DNS labels, resulting in potential excessive CPU consumption while processing a long, invalid hostname. IDNA processing now checks the length of labels for validity before conversion.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-770"
+          ],
+          "VendorSeverity": {
+            "amazon": 3,
+            "oracle-oval": 3
+          },
+          "References": [
+            "https://advisory.echohq.com/cve/CVE-2026-97044",
+            "https://go.dev/cl/851666",
+            "https://go.dev/cl/851765",
+            "https://go.dev/cl/868821",
+            "https://go.dev/cl/868822",
+            "https://go.dev/issue/82374",
+            "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
+            "https://linux.oracle.com/cve/CVE-2026-97044.html",
+            "https://linux.oracle.com/errata/ELSA-2026-115888.html",
+            "https://pkg.go.dev/vuln/GO-2026-7051"
+          ],
+          "PublishedDate": "2026-12-10T22:21:08.41Z",
+          "LastModifiedDate": "2026-12-15T19:19:46.767Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-97047",
+          "PkgID": "golang.org/x/net@v0.62.0",
+          "PkgName": "golang.org/x/net",
+          "PkgIdentifier": {
+            "PURL": "pkg:golang/golang.org/x/net@v0.62.0",
+            "UID": "ca8ad1f6e6816871"
+          },
+          "InstalledVersion": "v0.62.0",
+          "FixedVersion": "0.64.0",
+          "Status": "fixed",
+          "Layer": {
+            "Digest": "sha256:2383699cc2c9c5e1149b04dcc8ae0557fe4c1bcc762f3ad66620051115ce36e9",
+            "DiffID": "sha256:aff5782a08aba236a218b6d9701b612ab3ec27ac32f59815477749b81a668a30"
+          },
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-97047",
+          "DataSource": {
+            "ID": "govulndb",
+            "Name": "The Go Vulnerability Database",
+            "URL": "https://pkg.go.dev/vuln/"
+          },
+          "Title": "A malicious backend returning a very large number of trailers could ca ...",
+          "Description": "A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-407"
+          ],
+          "VendorSeverity": {
+            "amazon": 3,
+            "oracle-oval": 3
+          },
+          "References": [
+            "https://advisory.echohq.com/cve/CVE-2026-97047",
+            "https://go.dev/cl/862201",
+            "https://go.dev/cl/868107",
+            "https://go.dev/cl/868481",
+            "https://go.dev/cl/868821",
+            "https://go.dev/issue/82948",
+            "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
+            "https://linux.oracle.com/cve/CVE-2026-97047.html",
+            "https://linux.oracle.com/errata/ELSA-2026-115888.html",
+            "https://pkg.go.dev/vuln/GO-2026-7052"
+          ],
+          "PublishedDate": "2026-12-10T22:21:08.54Z",
+          "LastModifiedDate": "2026-12-15T19:19:47.487Z"
+        }
+      ]
+    }
+  ]
+}

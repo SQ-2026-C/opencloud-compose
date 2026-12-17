@@ -1,0 +1,8 @@
+#!/bin/sh
+# docker compose with the overlay of the quality tools appended to the COMPOSE_FILE of .env.
+#   quality/dc up -d --build          deploy the system (single command)
+#   quality/dc run --rm k6 run ...    run a tool
+set -e
+cd "$(dirname "$0")/.."
+base=$(grep -E '^COMPOSE_FILE=' .env | cut -d= -f2-)
+COMPOSE_FILE="${base:-docker-compose.yml};quality/tools.yml" COMPOSE_PATH_SEPARATOR=';' exec docker compose "$@"

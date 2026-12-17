@@ -1,0 +1,2 @@
+other link, no attack                          answers [200] median 0.223 s max 0.225 s
+other link, during attack on the first link    answers [200] median 6.821 s max 6.902 s

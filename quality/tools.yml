@@ -1,0 +1,45 @@
+---
+# Overlay for Project Delivery 4 (non-functional verification).
+# Used through quality/dc, which appends this file to the COMPOSE_FILE of .env.
+#
+# - Test environment: HTTP Basic auth is enabled in the proxy, so that the load
+#   generator can authenticate without the interactive OIDC flow (a WebDAV client
+#   with username and password).
+# - Tools: they run as containers on the network of the system, and only when
+#   called (profiles: ["tools"]). Traefik has the alias of OC_DOMAIN on that
+#   network, so the tools enter through the same point of entry as a real client.
+
+services:
+  opencloud:
+    environment:
+      PROXY_ENABLE_BASIC_AUTH: "true"
+
+  k6:
+    image: grafana/k6:0.55.0
+    profiles: ["tools"]
+    networks:
+      opencloud-net:
+    environment:
+      BASE_URL: https://${OC_DOMAIN:-cloud.opencloud.test}${TRAEFIK_PORT_HTTPS:+:}${TRAEFIK_PORT_HTTPS:-}
+    volumes:
+      - ./quality/performance:/scripts:ro
+      - ./quality/results:/results
+
+  zap:                                   # DAST (candidates for QS-2), against the point of entry
+    image: ghcr.io/zaproxy/zaproxy:stable
+    profiles: ["tools"]
+    networks:
+      opencloud-net:
+    volumes:
+      - ./quality/results/zap:/zap/wrk
+
+  trivy:                                 # SCA of the image and misconfiguration of the deployment
+    image: aquasec/trivy:0.58.1
+    profiles: ["tools"]
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+      - ./:/src:ro
+      - trivy-cache:/root/.cache/trivy
+
+volumes:
+  trivy-cache:

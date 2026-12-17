@@ -1,0 +1,25 @@
+## date
+2026-12-17T15:21:56-05:00
+## cpu
+CPU(s):                                  12
+Model name:                              AMD Ryzen 5 7535HS with Radeon Graphics
+Thread(s) per core:                      2
+Core(s) per socket:                      6
+Socket(s):                               1
+CPU(s) scaling MHz:                      94%
+CPU max MHz:                             4604.7568
+CPU min MHz:                             416.0930
+## memory
+               total        used        free      shared  buff/cache   available
+Mem:            14Gi       3.9Gi       5.7Gi        14Mi       5.5Gi        11Gi
+Swap:          8.0Gi       2.6Mi       8.0Gi
+## os
+7.3.8-300.fc45.x86_64
+PRETTY_NAME="Fedora Linux 45 (Workstation Edition)"
+## docker
+Server 29.10.2, 12 CPUs, 16016281600 bytes, storage overlayfs, cgroup 2
+Docker Compose version v5.8.1
+## repos
+opencloud git@github.com:SQ-2026-C/opencloud.git 0137608c04f75fd28a7e018bec4429b8f6236d10
+web git@github.com:SQ-2026-C/web.git cca715a6da46962eaa1079e130d05d9700462427
+opencloud-compose git@github.com:SQ-2026-C/opencloud-compose.git 21972f8c16039cc0a1cc17dfa6fc7857f220eb24
