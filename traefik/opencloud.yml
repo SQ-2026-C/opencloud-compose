@@ -16,6 +16,19 @@ services:
       - "traefik.http.routers.opencloud.middlewares=hsts-header"
       - "traefik.http.services.opencloud.loadbalancer.server.port=9200"
       - "traefik.http.routers.opencloud.${TRAEFIK_SERVICES_TLS_CONFIG}"
+      # Tactic for QS-2 (resist attacks: limit access): every request that verifies the password of a
+      # public link goes through a rate limit per client IP (token bucket): at most PUBLIC_LINK_RATE_BURST
+      # requests at once, refilled at PUBLIC_LINK_RATE_AVERAGE per PUBLIC_LINK_RATE_PERIOD; above it, 429.
+      # Paths: those of PublicShareAuthenticator in the proxy (public_share_auth.go).
+      - "traefik.http.middlewares.publiclink-ratelimit.ratelimit.average=${PUBLIC_LINK_RATE_AVERAGE:-100}"
+      - "traefik.http.middlewares.publiclink-ratelimit.ratelimit.period=${PUBLIC_LINK_RATE_PERIOD:-1h}"
+      - "traefik.http.middlewares.publiclink-ratelimit.ratelimit.burst=${PUBLIC_LINK_RATE_BURST:-100}"
+      - "traefik.http.routers.opencloud-publiclink.entrypoints=https"
+      - "traefik.http.routers.opencloud-publiclink.rule=Host(`${OC_DOMAIN:-cloud.opencloud.test}`) && (PathPrefix(`/dav/public-files`) || PathPrefix(`/remote.php/dav/public-files`) || ((PathPrefix(`/archiver`) || PathPrefix(`/app/open`) || PathPrefix(`/app/new`)) && (HeaderRegexp(`public-token`, `.+`) || QueryRegexp(`public-token`, `.+`))))"
+      - "traefik.http.routers.opencloud-publiclink.priority=1000"
+      - "traefik.http.routers.opencloud-publiclink.service=opencloud"
+      - "traefik.http.routers.opencloud-publiclink.middlewares=hsts-header,publiclink-ratelimit"
+      - "traefik.http.routers.opencloud-publiclink.${TRAEFIK_SERVICES_TLS_CONFIG}"
   traefik:
     image: traefik:v3.7.19
     # release notes: https://github.com/traefik/traefik/releases
