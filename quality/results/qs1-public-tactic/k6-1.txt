@@ -1,0 +1,79 @@
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"SMTP_HOST\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"DEFAULT_LANGUAGE\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"SMTP_AUTHENTICATION\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"SMTP_PASSWORD\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"START_ADDITIONAL_SERVICES\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"SMTP_USERNAME\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"SMTP_PORT\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"SMTP_PASSWORD\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"DEFAULT_LANGUAGE\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"SMTP_USERNAME\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"SMTP_AUTHENTICATION\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"SMTP_PORT\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"SMTP_HOST\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"SMTP_PORT\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"SMTP_USERNAME\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"SMTP_PASSWORD\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"SMTP_HOST\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"SMTP_AUTHENTICATION\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"DEFAULT_LANGUAGE\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"SMTP_AUTHENTICATION\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"SMTP_PORT\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"SMTP_USERNAME\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"SMTP_HOST\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"DEFAULT_LANGUAGE\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"SMTP_PASSWORD\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"SMTP_PASSWORD\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"SMTP_AUTHENTICATION\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"DEFAULT_LANGUAGE\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"SMTP_PORT\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"SMTP_HOST\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"SMTP_USERNAME\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"SMTP_PASSWORD\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"DEFAULT_LANGUAGE\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"SMTP_HOST\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"SMTP_USERNAME\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"SMTP_AUTHENTICATION\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"SMTP_PORT\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"SMTP_HOST\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"SMTP_USERNAME\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"SMTP_PASSWORD\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"SMTP_PORT\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"SMTP_AUTHENTICATION\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"DEFAULT_LANGUAGE\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"SMTP_USERNAME\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"SMTP_PASSWORD\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"SMTP_HOST\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"SMTP_PORT\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"SMTP_AUTHENTICATION\" variable is not set. Defaulting to a blank string."
+time="2026-12-17T20:54:41-05:00" level=warning msg="The \"DEFAULT_LANGUAGE\" variable is not set. Defaulting to a blank string."
+ Container opencloud-k6-run-7f8867affb29 Creating 
+ Container opencloud-k6-run-7f8867affb29 Created 
+
+     ✗ download: 200
+      ↳  85% — ✓ 12 / ✗ 2
+     ✗ list: 207
+      ↳  80% — ✓ 89 / ✗ 22
+
+     checks...........................: 80.80% 101 out of 125
+     data_received....................: 4.7 MB 67 kB/s
+     data_sent........................: 46 kB  654 B/s
+     http_req_blocked.................: avg=82.93µs  min=180ns    med=451ns    p(90)=903ns    p(95)=1.19µs   p(99)=2.6ms    max=3.25ms  
+     http_req_connecting..............: avg=5.55µs   min=0s       med=0s       p(90)=0s       p(95)=0s       p(99)=185.25µs max=212.46µs
+     http_req_duration................: avg=529.43ms min=494.47µs med=681.9ms  p(90)=705.11ms p(95)=711.74ms p(99)=714.33ms max=714.55ms
+       { expected_response:true }.....: avg=655.03ms min=224.93ms med=684.67ms p(90)=706.55ms p(95)=712.03ms p(99)=714.4ms  max=714.55ms
+     ✗ { scenario:load }..............: avg=544.49ms min=494.47µs med=682.68ms p(90)=705.6ms  p(95)=711.85ms p(99)=714.35ms max=714.55ms
+     http_req_failed..................: 19.20% 24 out of 125
+     ✗ { scenario:load }..............: 20.51% 24 out of 117
+     http_req_receiving...............: avg=203.85µs min=32.54µs  med=191.65µs p(90)=311.47µs p(95)=478.31µs p(99)=718.24µs max=778.83µs
+     http_req_sending.................: avg=146.4µs  min=39.13µs  med=128.71µs p(90)=243.86µs p(95)=282.2µs  p(99)=394.57µs max=515.58µs
+     http_req_tls_handshaking.........: avg=71.87µs  min=0s       med=0s       p(90)=0s       p(95)=0s       p(99)=2.37ms   max=2.92ms  
+     http_req_waiting.................: avg=529.08ms min=342.57µs med=681.58ms p(90)=704.79ms p(95)=711.39ms p(99)=713.89ms max=714.03ms
+     http_reqs........................: 125    1.778859/s
+     ✓ { scenario:load,status:429 }...: 24     0.341541/s
+     iteration_duration...............: avg=1.53s    min=1s       med=1.68s    p(90)=1.7s     p(95)=1.71s    p(99)=1.71s    max=1.71s   
+     iterations.......................: 125    1.778859/s
+     vus..............................: 3      min=1          max=3
+     vus_max..........................: 4      min=4          max=4
+
+time="2026-12-18T01:55:52Z" level=error msg="thresholds on metrics 'http_req_duration{scenario:load}, http_req_failed{scenario:load}' have been crossed"
