@@ -13,6 +13,9 @@ services:
   opencloud:
     environment:
       PROXY_ENABLE_BASIC_AUTH: "true"
+      # Tactic of QS-1 (branch entrega-4/qs1-auth-cache, needs the server branch of the same name):
+      # keep a successful basic auth verification for this long; 0 turns it off (same as before).
+      PROXY_BASIC_AUTH_CACHE_TTL: "${PROXY_BASIC_AUTH_CACHE_TTL:-60s}"
 
   k6:
     image: grafana/k6:0.55.0

@@ -1,0 +1,7 @@
+rep,kind,seconds_until_refused,tries,new_password_status
+1,password-changed,0.03,1,207
+1,account-disabled,10.04,36,
+2,password-changed,0.02,1,207
+2,account-disabled,10.05,36,
+3,password-changed,0.02,1,207
+3,account-disabled,10.06,36,
