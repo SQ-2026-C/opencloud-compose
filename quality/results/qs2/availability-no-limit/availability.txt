@@ -1,0 +1,2 @@
+attacker on link A: 10 connections, answers {401: 1217}
+legitimate user (own IP): 30 accesses, answers ['200'], median 6.780 s, max 6.842 s

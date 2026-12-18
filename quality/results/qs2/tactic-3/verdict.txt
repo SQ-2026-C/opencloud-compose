@@ -1,0 +1,9 @@
+target:                         https://cloud.opencloud.localtest.me:4443/dav/public-files/IgtjwzasoWAwCdm/secret.txt
+wrong attempts:                 1000 in 22.3 s (45 attempts/s, 1 workers)
+answers:                        {'401': 88, '429': 912}
+response time:                  median 0.003 s, max 0.399 s, baseline 0.197 s
+wrong passwords that got file:  0   (threshold 0)
+attempts after the first 100 failures not rejected nor delayed: 0   (threshold 0)
+correct password after attack:  429, file disclosed: False
+legitimate user during attack:  14 accesses, answers ['200', '429'], median 0.773 s, max 0.792 s
+QS-2: PASS

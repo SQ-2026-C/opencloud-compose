@@ -25,6 +25,14 @@ services:
       - ./quality/performance:/scripts:ro
       - ./quality/results:/results
 
+  probe:                                 # a legitimate client with its own IP (QS-2 availability)
+    image: python:3.12-slim
+    profiles: ["tools"]
+    networks:
+      opencloud-net:
+    volumes:
+      - ./quality:/quality:ro
+
   zap:                                   # DAST (candidates for QS-2), against the point of entry
     image: ghcr.io/zaproxy/zaproxy:stable
     profiles: ["tools"]

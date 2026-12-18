@@ -1,6 +1,6 @@
 {
-  "token": "GACEetWACoKIdGc",
-  "url": "https://cloud.opencloud.localtest.me:4443/s/GACEetWACoKIdGc",
+  "token": "lNRyWzzjOhnWRXN",
+  "url": "https://cloud.opencloud.localtest.me:4443/s/lNRyWzzjOhnWRXN",
   "password": "Qs2-Secret!2026",
   "file": "secret.txt",
   "content": "QS-2 confidential content: this text must never be disclosed without the password.\n"
